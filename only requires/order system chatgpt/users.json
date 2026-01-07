@@ -1,0 +1,39 @@
+{
+    "user1": {
+        "orders": []
+    },
+    "user2": {
+        "orders": [
+            {
+                "order_items": {
+                    "酸辣土豆丝": {
+                        "price": 15,
+                        "quantity": 2
+                    },
+                    "宫保鸡丁": {
+                        "price": 30,
+                        "quantity": 1
+                    },
+                    "红烧肉": {
+                        "price": 35,
+                        "quantity": 11
+                    }
+                },
+                "order_time": "2025-02-20 12:05:24"
+            },
+            {
+                "order_items": {
+                    "红烧肉": {
+                        "price": 35,
+                        "quantity": 999
+                    }
+                },
+                "order_time": "2025-02-20 12:05:45"
+            },
+            {
+                "order_items": {},
+                "order_time": ""
+            }
+        ]
+    }
+}

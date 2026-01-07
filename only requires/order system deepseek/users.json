@@ -1,0 +1,71 @@
+{
+  "user1": {
+    "orders": [
+      {
+        "order_items": {
+          "宫保鸡丁": {
+            "price": 30,
+            "quantity": 1
+          },
+          "酸辣土豆丝": {
+            "price": 15,
+            "quantity": 2
+          }
+        },
+        "order_time": "2025-02-05 12:30:00"
+      },
+      {
+        "order_items": {
+          "宫保鸡丁": {
+            "price": 30,
+            "quantity": 1
+          }
+        },
+        "order_time": "2025-02-09 14:07:31"
+      },
+      {
+        "order_items": {
+          "宫保鸡丁": {
+            "price": 30,
+            "quantity": 3
+          }
+        },
+        "order_time": "2025-02-09 15:00:53"
+      },
+      {
+        "order_items": {
+          "麻婆豆腐": {
+            "price": 20,
+            "quantity": 2
+          }
+        },
+        "order_time": "2025-02-22 02:42:12"
+      }
+    ]
+  },
+  "user2": {
+    "orders": [
+      {
+        "order_items": {
+          "酸辣土豆丝": {
+            "price": 15,
+            "quantity": 2
+          },
+          "宫保鸡丁": {
+            "price": 30,
+            "quantity": 1
+          }
+        },
+        "order_time": "2025-02-05 20:24:37"
+      }
+    ]
+  },
+  "users1": {
+    "orders": [
+      {
+        "order_items": {},
+        "order_time": "2025-02-22 15:38:51"
+      }
+    ]
+  }
+}
